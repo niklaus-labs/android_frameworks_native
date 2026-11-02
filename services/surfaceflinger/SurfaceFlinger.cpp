@@ -916,7 +916,8 @@ void chooseRenderEngineType(renderengine::RenderEngineCreationArgs::Builder& bui
 
 /**
  * Choose a suggested blurring algorithm if supportsBlur is true. By default Kawase will be
- * suggested as it's faster than a full Gaussian blur and looks close enough.
+ * suggested as it's faster than a full Gaussian blur and looks close enough. kawase_darkmoon is
+ * an opt-in alternative for low-end GPUs.
  */
 renderengine::RenderEngine::BlurAlgorithm chooseBlurAlgorithm(bool supportsBlur) {
     if (!supportsBlur) {
